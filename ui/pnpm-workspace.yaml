@@ -28,7 +28,7 @@ overrides:
   js-yaml@4: 4.3.2
   svgo@1: 2.8.4
   svgo@2: 2.8.4
-  http-proxy-middleware@2: 2.0.10
+  http-proxy-middleware@2: 2.0.12
   body-parser@1: 1.20.9
   "tailwindcss>postcss-selector-parser": "6.1.5"
 
@@ -48,6 +48,13 @@ overrides:
   follow-redirects: 1.16.3
   launch-editor: 2.14.2
   axios: 1.20.0
-  react-router: 7.18.2
-  glob: 14.0.2
-  minimatch: 11.0.1
+  react-router: 7.18.7
+  glob: 14.0.6
+  minimatch: 11.0.8
+
+  # --- 2026-12-03 依赖漏洞清零批次（GHSA-2026-12-01 波：2 critical / 11 high / 7 moderate）---
+  cross-spawn: 7.1.0
+  ws: 8.23.1
+  ws@7: 7.5.14
+  websocket-driver: 0.8.3
+  terser: 5.51.3
